@@ -1,0 +1,27 @@
+{
+  "dataset_rows": 569,
+  "n_features": 30,
+  "best_params": {
+    "m__C": 10,
+    "m__gamma": "scale"
+  },
+  "test_accuracy": 0.9737,
+  "test_precision": 1.0,
+  "test_recall": 0.9286,
+  "test_f1": 0.963,
+  "test_roc_auc": 0.9927,
+  "cv_comparison": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.9736,
+      "cv_recall": 0.9529
+    },
+    "SVM (RBF)": {
+      "cv_accuracy": 0.9714,
+      "cv_recall": 0.9471
+    },
+    "Random Forest": {
+      "cv_accuracy": 0.9604,
+      "cv_recall": 0.9353
+    }
+  }
+}
